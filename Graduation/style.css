@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    background: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.scene {
+    position: relative;
+    width: min(100vw, 177.7778vh);
+    aspect-ratio: 16 / 9;
+}
+.scene img {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.scene a {
+    position: absolute;
+    cursor: pointer;
+}
+.full { inset: 0; }
+.left { inset: 0 50% 0 0; }
+.right { inset: 0 0 0 50%; }
+/* index: 초록색 길 */
+.path { left: 18.75%; top: 0; width: 68.8542%; height: 70.5556%; }
+/* reh: 네 개의 세로 영역 */
+.strip1 { left: 0; top: 0; width: 27.0833%; height: 100%; }
+.strip2 { left: 27.0833%; top: 0; width: 20.3125%; height: 100%; }
+.strip3 { left: 47.3958%; top: 0; width: 27.1875%; height: 100%; }
+.strip4 { left: 74.5833%; top: 0; width: 25.4167%; height: 100%; }
+/* class2: 창문 속 으스스한 풍경 */
+.window { inset: 0; clip-path: polygon(0 0, 49.7% 0, 50.9% 52%, 0 59%); }
