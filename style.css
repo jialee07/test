@@ -31,9 +31,8 @@ body {
 .strip4 { left: 74.5833%; top: 0; width: 25.4167%; height: 100%; }
 .window { inset: 0; clip-path: polygon(0 0, 49.7% 0, 50.9% 52%, 0 59%); }
 
-/* Hover: highlight only the active link. */
-.scene a { transition: background-color 0.18s ease; }
-.scene a:hover, .scene a:focus-visible { background-color: rgba(255,255,255,0.22); }
+/* Keyboard focus indicator. */
+.scene a:focus-visible { background-color: rgba(255,255,255,0.22); }
 .scene a:focus-visible { outline: 2px solid white; outline-offset: -2px; }
 /* Eight images, four columns and two rows. */
 .result-grid {
